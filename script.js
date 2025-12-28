@@ -1,5 +1,5 @@
-const OWNER = "YOUR_GITHUB_NAME";
-const REPO  = "YOUR_REPO_NAME";
+const OWNER = "achapi";
+const REPO  = "chat";
 const ISSUE = 1;
 
 const api =
