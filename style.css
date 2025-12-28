@@ -1,0 +1,33 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #f2f2f2;
+  padding: 20px;
+}
+
+#room-title {
+  margin-bottom: 10px;
+}
+
+#chat {
+  background: white;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.message {
+  margin-bottom: 14px;
+}
+
+.user {
+  font-weight: bold;
+}
+
+.time {
+  font-size: 0.8em;
+  color: #666;
+}
+
+.body {
+  margin-top: 4px;
+  white-space: pre-wrap;
+}
